@@ -1,0 +1,129 @@
+{
+  "app": {
+    "title": "PDF Ninja",
+    "description": "Offline PDF tools — no upload, no server, everything stays on your device."
+  },
+  "nav": {
+    "home": "Home",
+    "merge": "Merge",
+    "split": "Split",
+    "reorder": "Reorder",
+    "numbering": "Numbering",
+    "watermark": "Watermark"
+  },
+  "home": {
+    "hero": "Your PDFs never leave your device",
+    "subtitle": "Drop your PDF files here to get started",
+    "dropzone": "Drop PDF files here or click to browse",
+    "dropzoneActive": "Drop files here...",
+    "toolPicker": "What would you like to do?",
+    "mergeHint": "{count} files selected — ready to merge",
+    "or": "or choose a tool"
+  },
+  "tools": {
+    "merge": {
+      "title": "Merge PDFs",
+      "description": "Combine multiple PDFs into one document",
+      "addFiles": "Add more files",
+      "dragToReorder": "Drag to reorder files",
+      "mergeButton": "Merge & Download"
+    },
+    "split": {
+      "title": "Split PDF",
+      "description": "Extract pages or split into multiple files",
+      "mode": {
+        "ranges": "Page Ranges",
+        "specific": "Specific Pages",
+        "every": "Every N Pages"
+      },
+      "rangesPlaceholder": "e.g. 1-3, 5, 7-9",
+      "specificPlaceholder": "e.g. 1, 3, 5, 7",
+      "everyLabel": "Split every",
+      "everyPages": "pages",
+      "splitButton": "Split & Download"
+    },
+    "reorder": {
+      "title": "Reorder Pages",
+      "description": "Drag, rotate, delete, and rearrange pages",
+      "rotate": "Rotate",
+      "delete": "Delete",
+      "duplicate": "Duplicate",
+      "selectAll": "Select All",
+      "deselectAll": "Deselect All",
+      "exportButton": "Export PDF"
+    },
+    "numbering": {
+      "title": "Page Numbering",
+      "description": "Add page numbers to your PDF",
+      "position": "Position",
+      "format": "Format",
+      "formatHelp": "Use {n} for page number, {total} for total pages",
+      "startNumber": "Start at",
+      "fontSize": "Font size",
+      "opacity": "Opacity",
+      "preview": "Preview",
+      "applyButton": "Apply & Download"
+    },
+    "watermark": {
+      "title": "Watermark",
+      "description": "Add text or image watermark to your PDF",
+      "mode": {
+        "text": "Text",
+        "image": "Image"
+      },
+      "textPlaceholder": "Enter watermark text...",
+      "uploadImage": "Upload image",
+      "opacity": "Opacity",
+      "angle": "Angle",
+      "fontSize": "Font size",
+      "position": "Position",
+      "positions": {
+        "tile": "Tile (repeat)",
+        "center": "Center",
+        "top-left": "Top Left",
+        "top-right": "Top Right",
+        "bottom-left": "Bottom Left",
+        "bottom-right": "Bottom Right"
+      },
+      "pageRange": "Page range",
+      "pageRangeAll": "All pages",
+      "color": "Color",
+      "presets": "Presets",
+      "preset": {
+        "confidential": "CONFIDENTIAL",
+        "draft": "DRAFT",
+        "copy": "COPY"
+      },
+      "applyButton": "Apply & Download"
+    }
+  },
+  "export": {
+    "title": "Export",
+    "filename": "File name",
+    "download": "Download",
+    "downloading": "Preparing..."
+  },
+  "shared": {
+    "undo": "Undo",
+    "redo": "Redo",
+    "cancel": "Cancel",
+    "close": "Close",
+    "processing": "Processing...",
+    "error": "Something went wrong",
+    "errorProtected": "This PDF is password-protected",
+    "errorCorrupted": "This file appears to be corrupted",
+    "errorNotPdf": "Only PDF files are accepted",
+    "page": "Page",
+    "pages": "pages",
+    "of": "of",
+    "before": "Before",
+    "after": "After",
+    "zoom": "Zoom",
+    "noFiles": "No files loaded"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  }
+}

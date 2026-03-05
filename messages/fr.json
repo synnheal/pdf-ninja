@@ -1,0 +1,129 @@
+{
+  "app": {
+    "title": "PDF Ninja",
+    "description": "Outils PDF hors-ligne — aucun envoi, aucun serveur, tout reste sur votre appareil."
+  },
+  "nav": {
+    "home": "Accueil",
+    "merge": "Fusionner",
+    "split": "Diviser",
+    "reorder": "Réorganiser",
+    "numbering": "Numérotation",
+    "watermark": "Filigrane"
+  },
+  "home": {
+    "hero": "Vos PDFs ne quittent jamais votre appareil",
+    "subtitle": "Déposez vos fichiers PDF ici pour commencer",
+    "dropzone": "Déposez vos fichiers PDF ici ou cliquez pour parcourir",
+    "dropzoneActive": "Déposez les fichiers ici...",
+    "toolPicker": "Que souhaitez-vous faire ?",
+    "mergeHint": "{count} fichiers sélectionnés — prêt à fusionner",
+    "or": "ou choisissez un outil"
+  },
+  "tools": {
+    "merge": {
+      "title": "Fusionner des PDFs",
+      "description": "Combiner plusieurs PDFs en un seul document",
+      "addFiles": "Ajouter des fichiers",
+      "dragToReorder": "Glissez pour réorganiser",
+      "mergeButton": "Fusionner & Télécharger"
+    },
+    "split": {
+      "title": "Diviser un PDF",
+      "description": "Extraire des pages ou diviser en plusieurs fichiers",
+      "mode": {
+        "ranges": "Plages de pages",
+        "specific": "Pages spécifiques",
+        "every": "Toutes les N pages"
+      },
+      "rangesPlaceholder": "ex. 1-3, 5, 7-9",
+      "specificPlaceholder": "ex. 1, 3, 5, 7",
+      "everyLabel": "Diviser toutes les",
+      "everyPages": "pages",
+      "splitButton": "Diviser & Télécharger"
+    },
+    "reorder": {
+      "title": "Réorganiser les pages",
+      "description": "Glissez, pivotez, supprimez et réorganisez les pages",
+      "rotate": "Pivoter",
+      "delete": "Supprimer",
+      "duplicate": "Dupliquer",
+      "selectAll": "Tout sélectionner",
+      "deselectAll": "Tout désélectionner",
+      "exportButton": "Exporter le PDF"
+    },
+    "numbering": {
+      "title": "Numérotation de pages",
+      "description": "Ajouter des numéros de page à votre PDF",
+      "position": "Position",
+      "format": "Format",
+      "formatHelp": "Utilisez {n} pour le numéro, {total} pour le total",
+      "startNumber": "Commencer à",
+      "fontSize": "Taille de police",
+      "opacity": "Opacité",
+      "preview": "Aperçu",
+      "applyButton": "Appliquer & Télécharger"
+    },
+    "watermark": {
+      "title": "Filigrane",
+      "description": "Ajouter un filigrane texte ou image à votre PDF",
+      "mode": {
+        "text": "Texte",
+        "image": "Image"
+      },
+      "textPlaceholder": "Saisissez le texte du filigrane...",
+      "uploadImage": "Importer une image",
+      "opacity": "Opacité",
+      "angle": "Angle",
+      "fontSize": "Taille de police",
+      "position": "Position",
+      "positions": {
+        "tile": "Mosaïque (répéter)",
+        "center": "Centre",
+        "top-left": "Haut gauche",
+        "top-right": "Haut droit",
+        "bottom-left": "Bas gauche",
+        "bottom-right": "Bas droit"
+      },
+      "pageRange": "Plage de pages",
+      "pageRangeAll": "Toutes les pages",
+      "color": "Couleur",
+      "presets": "Modèles",
+      "preset": {
+        "confidential": "CONFIDENTIEL",
+        "draft": "BROUILLON",
+        "copy": "COPIE"
+      },
+      "applyButton": "Appliquer & Télécharger"
+    }
+  },
+  "export": {
+    "title": "Exporter",
+    "filename": "Nom du fichier",
+    "download": "Télécharger",
+    "downloading": "Préparation..."
+  },
+  "shared": {
+    "undo": "Annuler",
+    "redo": "Rétablir",
+    "cancel": "Annuler",
+    "close": "Fermer",
+    "processing": "Traitement en cours...",
+    "error": "Une erreur est survenue",
+    "errorProtected": "Ce PDF est protégé par un mot de passe",
+    "errorCorrupted": "Ce fichier semble être corrompu",
+    "errorNotPdf": "Seuls les fichiers PDF sont acceptés",
+    "page": "Page",
+    "pages": "pages",
+    "of": "sur",
+    "before": "Avant",
+    "after": "Après",
+    "zoom": "Zoom",
+    "noFiles": "Aucun fichier chargé"
+  },
+  "theme": {
+    "light": "Clair",
+    "dark": "Sombre",
+    "system": "Système"
+  }
+}
