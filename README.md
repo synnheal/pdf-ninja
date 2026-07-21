@@ -1,25 +1,26 @@
 <div align="center">
 
-# PDF Ninja
+# 🥷 PDF Ninja
 
-**Merge, split, reorder, watermark, and number PDF pages — 100% client-side.**
+### *Merge, split, reorder, watermark, and number PDF pages — 100% client-side.*
 
-*Fusionnez, decoupez, reorganisez, filigranez et numerotez des pages PDF — 100% cote client.*
+**English** · [🇫🇷 Français](README.fr.md)
 
-[English](#english) | [Francais](#francais)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Client-side](https://img.shields.io/badge/100%25-client--side-FF3D00?style=flat-square)
 
 </div>
 
 ---
 
-## English
 
-### What is PDF Ninja?
+## 📖 What is PDF Ninja?
 
 PDF Ninja is a full-featured PDF manipulation toolkit that runs entirely in your browser. Merge multiple PDFs, split by page ranges, reorder pages with drag-and-drop, add watermarks, insert page numbers, and export — all without uploading files to any server.
 
-### Features
-
+## ✨ Features
 - **Merge PDFs** — Combine multiple PDF files into one with drag-and-drop ordering
 - **Split by Range** — Extract specific pages or ranges into separate files
 - **Page Reordering** — Drag-and-drop page thumbnails to rearrange
@@ -33,8 +34,7 @@ PDF Ninja is a full-featured PDF manipulation toolkit that runs entirely in your
 - **Dark / Light Mode** — Theme toggle
 - **Bilingual UI** — Full English & French interface
 
-### Tech Stack
-
+## 🧰 Tech stack
 | Layer | Technology |
 |-------|-----------|
 | Framework | Next.js 16 (App Router) |
@@ -46,8 +46,7 @@ PDF Ninja is a full-featured PDF manipulation toolkit that runs entirely in your
 | Archive | JSZip + FileSaver |
 | i18n | next-intl |
 
-### Getting Started
-
+## 🚀 Getting started
 ```bash
 npm install
 npm run dev
@@ -55,42 +54,15 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
----
-
-## Francais
-
-### Qu'est-ce que PDF Ninja ?
-
-PDF Ninja est une boite a outils PDF complete qui fonctionne entierement dans votre navigateur. Fusionnez plusieurs PDF, decoupez par plages de pages, reorganisez par glisser-deposer, ajoutez des filigranes, inserez des numeros de page, et exportez — le tout sans envoyer de fichiers a un serveur.
-
-### Fonctionnalites
-
-- **Fusion de PDF** — Combinez plusieurs fichiers PDF avec un ordre par glisser-deposer
-- **Decoupage par Plage** — Extrayez des pages ou plages specifiques en fichiers separes
-- **Reorganisation de Pages** — Glissez-deposez les miniatures pour rearanger
-- **Filigranes** — Ajoutez des filigranes texte avec police, taille, position et opacite configurables
-- **Numerotation de Pages** — Inserez des numeros de page avec formatage et positionnement flexibles
-- **Miniatures de Pages** — Grille visuelle de toutes les pages pour une navigation facile
-- **Apercu Avant/Apres** — Basculez pour comparer l'original et le modifie
-- **Annuler/Retablir** — Historique complet pour toutes les operations
-- **Upload Glisser-Deposer** — Deposez des PDF n'importe ou sur la page
-- **Export ZIP** — Telechargez les resultats en une archive
-- **Mode Sombre / Clair** — Bascule de theme
-- **Interface Bilingue** — Anglais et francais complets
-
-### Demarrage Rapide
-
-```bash
-npm install
-npm run dev
-```
-
-Ouvrez [http://localhost:3000](http://localhost:3000).
 
 ---
 
 <div align="center">
+<sub>
 
-**Built with Next.js, TypeScript & Tailwind CSS**
+Built with care by <b><a href="https://nathanfernandes.fr">Nathan Fernandes</a></b> — Founder of SYNN-IA · Dijon, France
 
+🌐 <a href="https://nathanfernandes.fr">Portfolio</a> · 💼 <a href="https://www.linkedin.com/in/nathan-fernandes-a5793b377/">LinkedIn</a> · 🐙 <a href="https://github.com/SynnIA">GitHub</a>
+
+</sub>
 </div>
